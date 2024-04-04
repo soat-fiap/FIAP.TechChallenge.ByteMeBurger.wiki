@@ -1,0 +1,1 @@
+[Event Storming](https://miro.com/app/board/uXjVKYt3-2c=/#tpicker-content)
