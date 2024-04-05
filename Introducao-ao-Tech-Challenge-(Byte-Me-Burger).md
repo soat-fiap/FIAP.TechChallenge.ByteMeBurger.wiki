@@ -18,6 +18,7 @@ Para solucionar o problema, a lanchonete irá investir em um sistema de autoaten
     * Lanche
     * Acompanhamento
     * Bebida
+    * Sobremesa
 
   * Em cada etapa é exibido o nome, descrição e preço de cada produto.
 
