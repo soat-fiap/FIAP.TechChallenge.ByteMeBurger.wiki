@@ -1,7 +1,8 @@
 # Entities
-* Customer
+* Customer `Aggregate`
   * Person that can place an order on the system, they can self Identity or not, registration is also optional
   * A customer can have CPF (required), Name and E-mail, the last ones are optional
+
 * Order `Aggregate`
   * Has an unique identifier
   * Has an property to inform creation date
@@ -9,16 +10,21 @@
   * An order must have at least one item
   * The order status will change as it moves through the kitchen until it gets delivered to the customer
 
-* Payment
+* Product `Aggregate`
+  * Has an unique identifier
+  * Has an property to inform creation date
+  * Name
+  * Description
+  * Category
+  * Price
+
+* Payment `Aggregate`
   * Transaction that can confirm or not that an order can be sent to prepare.
   * Has an unique identifier
   * Link for QR Code used on payment
 
 # Value Objects
-* Product
-  * Menu items available for selling.
-  * Must have a Name, Description, Price and Category (Meal, Fries & Sides, Beverage or Sweats & Treats)
-  * Two Products cannot have the same Name, Description and Category
+* Cpf
 
 # Actors
 * Customer
@@ -43,3 +49,38 @@
 * Update Product
 * List Products
 * List orders
+
+# Events
+* CustomerRegistered
+* OrderCreated
+* OrderPaymentConfirmed
+* OrderStatusChanged
+* ProductCreated
+* ProductDeleted
+* ProductUpdated
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
