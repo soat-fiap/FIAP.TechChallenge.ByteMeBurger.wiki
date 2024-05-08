@@ -1,3 +1,4 @@
+# WIP
 
 # System context
 ![image](https://github.com/soat-fiap/FIAP.TechChallenge.ByteMeBurger/assets/9323529/a3f7b94e-29c8-49a8-92b0-e1f5c4a11985)
