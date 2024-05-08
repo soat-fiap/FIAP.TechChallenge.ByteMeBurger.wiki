@@ -1,11 +1,14 @@
 # Tech Challenge Wiki
 * [What is TECHallenge][home]
 * DDD Artifacts
-  * [Ubiquitous Language](./Dictionary)
+  
   * [Domain](./Usage)
-  * [Event Storming](./Usage)
-  * [Events][home]
-  * [Commands & Actors](./Usage%3A-Default-mode-(enquire))
+
+  * [Event Storming](./DDD-Dictionary-(WIP)#events)
+  * [Ubiquitous Language](./Dictionary)
+    * [Entities](https://github.com/soat-fiap/FIAP.TechChallenge.ByteMeBurger/wiki/DDD-Dictionary-(WIP)#entities)
+    * [Events](./DDD-Dictionary-(WIP)#events)
+    * [Commands & Actors](./Usage%3A-Default-mode-(enquire))
   * [Bounded Contexts](./Usage%3A-Tutorial-mode)
   * [Examples](./Examples)
 * Architecture
