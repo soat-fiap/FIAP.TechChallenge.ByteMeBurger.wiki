@@ -13,7 +13,7 @@
   * [C4 Diagram Draft for Ports & Adapters (Phase 1)][portsnadaptersc4]
 
 
-[eventstorm]: EventStorming
+[eventstorm]: Event-Storming
 [ubiquitous]: ./Ubiquitous-Language
 [entities]: Ubiquitous-Language#entities
 [commands]: Ubiquitous-Language#commands
