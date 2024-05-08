@@ -21,7 +21,7 @@
 [domain]: ./DDD/Domain
 [events]: ./DDD/Events
 [ubiquitous]: ./DDD/UbiquitousLanguage
-[entities]: (./DDD/UbiquitousLanguage#entities)
+[entities]: UbiquitousLanguage#entities
 [commands]: ./DDD/UbiquitousLanguage#commands
 [actors]: ./DDD/UbiquitousLanguage#actors
 [events]: ./DDD/UbiquitousLanguage#events
