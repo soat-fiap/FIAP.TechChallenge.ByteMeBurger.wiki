@@ -35,7 +35,7 @@
     * Employee responsible for preparing the Order and update its status accordingly
 
 # Commands
-* Confirm Order
+* Create Order
 * Cancel Order
 * Change Order status
 * Send Notification
