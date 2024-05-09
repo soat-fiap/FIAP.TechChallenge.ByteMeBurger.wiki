@@ -1,5 +1,5 @@
 # Tech Challenge Wiki
-* [What is TECHallenge](./TechChallengeIntro)
+* [What is TECHallenge](Tech-Challenge-Intro)
 * DDD Artifacts 
   * [Event Storming][eventstorm]
     * [Miro Board](https://miro.com/app/board/uXjVKYt3-2c=/#tpicker-content)
