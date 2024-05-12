@@ -1,7 +1,7 @@
 # Tech Challenge Wiki
 * [What's the Tech Challenge](Tech-Challenge-Intro)
 * DDD Artifacts 
-  * [Event Storming][eventstorm]
+  * Event Storming
     * [Miro Board](https://miro.com/app/board/uXjVKYt3-2c=/#tpicker-content)
     * [Ubiquitous Language][ubiquitous]
       * [Entities][entities]
