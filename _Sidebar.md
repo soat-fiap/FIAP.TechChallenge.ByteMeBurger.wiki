@@ -1,5 +1,5 @@
 # Tech Challenge Wiki
-* [What is the Tech Challenge](Tech-Challenge-Intro)
+* [What's the Tech Challenge](Tech-Challenge-Intro)
 * DDD Artifacts 
   * Event Storming
     * [Miro Board](https://miro.com/app/board/uXjVKX0eILI=/)
