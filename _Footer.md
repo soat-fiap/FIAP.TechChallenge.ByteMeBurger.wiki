@@ -1,1 +1,1 @@
-test footer
+_If you find yourself lost in this Wiki, don't worry, we're all lost together._
