@@ -38,6 +38,8 @@
 * Create Order
 * Cancel Order
 * Change Order status
+* Confirm Order
+* Checkout Order
 * Send Notification
 * Approve Payment
 * Reject Payment
@@ -49,12 +51,17 @@
 * Update Product
 * List Products
 * List orders
+* Add Meal
+* Add Sides
+* Add Drink
+* Add Dessert
 
 # Events
-* CustomerRegistered
-* OrderCreated
-* OrderPaymentConfirmed
-* OrderStatusChanged
-* ProductCreated
-* ProductDeleted
-* ProductUpdated
+* Customer Registered
+* Order Created
+* Order Cancelled
+* Order Payment Confirmed
+* Order Status Changed
+* Product Created
+* Product Deleted
+* Product Updated
