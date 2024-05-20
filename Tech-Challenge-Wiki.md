@@ -1,4 +1,3 @@
-# Tech Challenge Wiki
 * [What's the Tech Challenge](Tech-Challenge-Intro)
 * DDD Artifacts 
   * Event Storming
