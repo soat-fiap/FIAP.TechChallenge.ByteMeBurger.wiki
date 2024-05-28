@@ -36,9 +36,9 @@
     - [x] Disponibilidade e a confiabilidade com Probes
     - [x] Dimensionamento automático com HPA
 - [ ] **Kubernetes Parte II:**
-    - [ ] Trabalhando de forma ativa utilizando os Jobs
+    - [x] Trabalhando de forma ativa utilizando os Jobs
     - [ ] Logs e monitoramento EFK
-    - [ ] Trabalhando com Helm
+    - [x] Trabalhando com Helm
     - [ ] Trabalhando com EKS
     - [ ] AWS EKS na prática - Parte 1
     - [ ] AWS EKS na prática - Parte 2
