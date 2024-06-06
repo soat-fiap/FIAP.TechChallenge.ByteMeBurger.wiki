@@ -37,18 +37,18 @@
     - [x] Dimensionamento automático com HPA
 - [ ] **Kubernetes Parte II:**
     - [x] Trabalhando de forma ativa utilizando os Jobs
-    - [ ] Logs e monitoramento EFK
+    - [x] Logs e monitoramento EFK
     - [x] Trabalhando com Helm
-    - [ ] Trabalhando com EKS
-    - [ ] AWS EKS na prática - Parte 1
-    - [ ] AWS EKS na prática - Parte 2
-    - [ ] Kubernetes CI/CD
-    - [ ] Segurança no AWS EKS
-    - [ ] Monitoramento e Logging EKS
+    - [x] Trabalhando com EKS
+    - [x] AWS EKS na prática - Parte 1
+    - [x] AWS EKS na prática - Parte 2
+    - [x] Kubernetes CI/CD
+    - [x] Segurança no AWS EKS
+    - [x] Monitoramento e Logging EKS
 - [ ] **Clean Architecture:**
-    - [ ] A Clean Architecture
-    - [ ] Entendo a arquitetura na Clean Architecture
-    - [ ] A camada Entidades na Clean Architecture
+    - [x] A Clean Architecture
+    - [x] Entendo a arquitetura na Clean Architecture
+    - [x] A camada Entidades na Clean Architecture
     - [ ] Aplicando técnicas de Clean Code em testes na prática
     - [ ] Clean architecture - Program paradigms e components paradigms
     - [ ] Clean architecture - Design Principles
