@@ -45,3 +45,24 @@ https://webhook.site/
 
 ### Webhook details
 https://www.mercadopago.com.br/developers/en/docs/your-integrations/notifications/webhooks
+
+### Sample request
+
+```
+curl --location 'http://localhost/webhook?type=payment&data_id=999998' \
+--header 'x-signature: ts=123123,v1=123123123132' \
+--header 'x-request-id: 4100f590-06c4-48aa-b143-1c02f7da6e11' \
+--header 'Content-Type: application/json' \
+--data '{
+  "action": "payment.update",
+  "api_version": "v1",
+  "data": {
+    "id": "999998"
+  },
+  "date_created": "2021-11-01T02:02:02Z",
+  "id": "123456",
+  "live_mode": false,
+  "type": "payment",
+  "user_id": 22222
+}'
+```
