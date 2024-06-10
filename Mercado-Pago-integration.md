@@ -42,3 +42,6 @@ Most of details can be found on Mercado Pago's documentation https://www.mercado
 You can use this website to test your webhook messages initially.
 It also allows you to forward the messages to your local machine 
 https://webhook.site/
+
+### Webhook details
+https://www.mercadopago.com.br/developers/en/docs/your-integrations/notifications/webhooks
