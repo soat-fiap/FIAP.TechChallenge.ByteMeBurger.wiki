@@ -1,3 +1,6 @@
+> [!NOTE]  
+> This document assumes you've checked the official documentation for guidance. This is based on the information I need for my solution and should not be considered as the only one. There's details about POS, Stores that you are not described and can be required depending on the solution you choose
+
 ## Integration with POS (Point of Sales)
 
 Since I already have listed my finding about Dynamic QR Code I'm not gonna do it again 😄 
@@ -34,3 +37,8 @@ This is the way to go if you also want to suppor payment with Credit Card
 [Here](https://github.com/soat-fiap/FIAP.TechChallenge.ByteMeBurger/blob/main/src/FIAP.TechChallenge.ByteMeBurger.MercadoPago.Gateway/Auth/MercadoPagoMessageAuthorizationFilter.cs) is my implementation of a filter to validate MercadoPago's messages (TODO https://github.com/soat-fiap/FIAP.TechChallenge.ByteMeBurger/issues/98)
 
 Most of details can be found on Mercado Pago's documentation https://www.mercadopago.com.br/developers/pt/reference
+
+### Testing
+You can use this website to test your webhook messages initially.
+It also allows you to forward the messages to your local machine 
+https://webhook.site/
