@@ -28,12 +28,7 @@ graph LR
             IProductRepository
             IProductRepository
         end
-        subgraph Application
-            OrderController[OrdersService]
-            CustomerController[CustomersService]
-            ProductController[ProductsService]
-            PaymentController[PaymentsService]
-        end
+       
          subgraph UseCase
             CreateOrderUseCase
             UpdateOrderStatusUseCase
@@ -46,7 +41,12 @@ graph LR
             UpdatePaymentStatusUseCase
         end
     end
-  
+   subgraph Application
+            OrderController[OrdersService]
+            CustomerController[CustomersService]
+            ProductController[ProductsService]
+            PaymentController[PaymentsService]
+        end
     subgraph Presentation
         CustomerApiController
         ProductApiController
