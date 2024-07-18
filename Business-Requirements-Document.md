@@ -1,5 +1,3 @@
-## Business Requirements Document
-
 ### 1. User Management
 
 **BR-U-001:** Unique User Registration - The application shall only allow one user registration per unique CPF number.
