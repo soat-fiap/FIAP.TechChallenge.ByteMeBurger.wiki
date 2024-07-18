@@ -10,3 +10,6 @@
 
 # Component
 ![image](https://github.com/soat-fiap/FIAP.TechChallenge.ByteMeBurger/assets/9323529/57316f4a-8b19-4280-bedb-360278f276bb)
+
+# Component (Phase 2)
+![image](https://github.com/user-attachments/assets/f3e4f6bd-9e8b-430d-8dcf-994791aff5ab)
