@@ -34,14 +34,12 @@ sequenceDiagram
     CreatePaymentUseCase -->>- PaymentService: return Payment
     
     alt update order payment
-        CreatePaymentUseCase ->>+ DomainEventHandler: Raise PaymentCreated event
-        DomainEventHandler ->>+ OrderService: Update order payment Id
-        OrderService -->>- DomainEventHandler: response
-        DomainEventHandler -->>- CreatePaymentUseCase: response
+        PaymentService ->>+ UpdareOrderPaymentUseCase: Update order payment Id
+        UpdareOrderPaymentUseCase -->>- PaymentService: respose
     end
 
-    PaymentService -->>- PaymentController: Update order payment id
-    PaymentController -->>- HttpClient: Update order payment id
+    PaymentService -->>- PaymentController: Order id
+    PaymentController -->>- HttpClient: Order id
 ```
 # Sync Payment status
 
@@ -59,10 +57,8 @@ actor MercadoPago
     IPaymentGateway -->>- PaymentService: response
     PaymentService ->>+ UpdatePaymentStatusUseCase: Update payment status
     alt if payment is Approved
-        UpdatePaymentStatusUseCase ->>+ DomainEventHandler: Raise PaymentStatusUpdated event
-        DomainEventHandler ->>+ OrderService: Update Order status to Received
-        OrderService -->>- DomainEventHandler: response
-        DomainEventHandler -->>- UpdatePaymentStatusUseCase: response
+        UpdatePaymentStatusUseCase ->>+ UpdateOrderStatusUseCase: Raise PaymentStatusUpdated event
+        UpdateOrderStatusUseCase -->>- UpdatePaymentStatusUseCase: response
     end
     UpdatePaymentStatusUseCase -->>- PaymentService: response
     PaymentService -->>- WebhookController: response
